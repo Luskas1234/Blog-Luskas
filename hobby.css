@@ -1,0 +1,18 @@
+body{
+    text-align: center;
+    align-items: center;
+}
+.card{
+    text-align: center;
+    height: 500px;
+    width: 1200px;
+    text-align: justify;
+    padding: 20px;
+    border: 2px solid rgb(94, 125, 89);
+    border-radius: 10px ;
+    overflow: auto;
+}
+.cards{
+    margin-bottom:30px ;
+    margin-left: 300px;
+}

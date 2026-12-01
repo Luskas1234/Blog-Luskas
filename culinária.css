@@ -1,0 +1,16 @@
+.card{
+    height: 700px;
+    width: 1200px;
+    text-align: justify;
+    padding: 20px;
+    border: 2px solid rgb(94, 125, 89);
+    border-radius: 10px ;
+    overflow: auto;
+}
+.cards{
+    text-align: center;
+    margin-left: 300px;
+}
+h2{
+    text-align: center;
+}

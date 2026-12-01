@@ -1,0 +1,8 @@
+    .container{
+    margin: 10px;
+    padding: 10px;
+    background-color: rgba(237, 237, 232, 0.911); 
+    border: 2px solid rgb(94, 125, 89);
+    border-radius: 10px;
+}
+

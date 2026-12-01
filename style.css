@@ -1,0 +1,99 @@
+.card{
+    width: 250px;
+    padding: 20px;
+    background-color:rgb(237, 237, 232) ;
+    border: 2px dashed rgb(94, 125, 89);
+    border-radius: 10px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+    gap: 30px;
+
+}
+.tudo{
+    margin: 10px;
+    padding: 10px;
+    background-color: rgba(237, 237, 232, 0.911); 
+    border: 2px solid rgb(94, 125, 89);
+    border-radius: 10px;
+}
+.container {
+    font-size: 35px;
+    margin: 10px;
+    padding: 20px;
+    background-color: rgba(237, 237, 232, 0.911); 
+    border: 2px solid rgb(94, 125, 89);
+    border-radius: 10px;
+}
+button{
+    background: rgb(45, 114, 68);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+button:hover{
+background: rgb(101, 192, 73);
+}
+button:active{
+    background: lime;
+}
+input{
+    width: 300px;
+    padding: 10px;
+    border: 2px solid rgb(27, 56, 45); 
+}
+input:focus{border-color: rgb(45, 156, 82);}
+div a{
+    padding: 30px 80px;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-decoration: none;
+    border: 1px solid rgb(30, 78, 38);
+    border-radius: 50px;
+    background-color: rgba(198, 238, 198, 0.521);
+}
+
+.butao{
+    margin: 35px;
+    display: flex;
+    gap: 285px;
+}
+.cor{
+background-color: rgba(198, 238, 198, 0.521);
+            color: rgb(0, 0, 0);
+            padding: 15px;
+            border: none;
+            transition: 1s;
+}
+.cor:hover{
+    background-color: rgba(35, 82, 35, 0.671); 
+    color: white;
+}
+.tamanho{
+padding: 30px 80px;
+}
+.tamanho:hover{
+    padding: 40px 100px;
+}
+.bordas{
+    border: 2px solid green;
+    border-radius: 0px;
+}
+.bordas:hover{
+    border: 2px dashed lightgreen;
+}
+.transparencia{
+    opacity: 1;
+}
+.transparencia:hover{
+    opacity: 0.3;
+}
+.scale:hover{
+    transform: scale(2.4);
+}
+.rotate:hover{
+    transform: rotate(360deg);
+}
