@@ -14,3 +14,12 @@
 h2{
     text-align: center;
 }
+a{
+    padding: 30px 80px;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-decoration: none;
+    border: 1px solid rgb(30, 78, 38);
+    border-radius: 50px;
+    background-color: rgba(198, 238, 198, 0.521);
+}
